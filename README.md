@@ -6,7 +6,7 @@
 此外还有一个[Vue3组件版本](https://github.com/guohaolian/animated-characters-login-page)和
 [React版本](https://github.com/guohaolian/animatedlogin_React)
 ## 预览
-[点击这里在线预览](https://animatedlogin.pages.dev/)   OR   [点击这里在线预览](https://animatedlogin-eta.vercel.app/)
+[点击这里在线预览](https://interestedlogin.pages.dev/)   OR   [点击这里在线预览](https://animatedlogin-eta.vercel.app/)
 ### 页面布局
 - **左侧面板**：4 个动画角色（紫色矩形、黑色矩形、橙色半圆、黄色圆角矩形）
 - **右侧面板**：登录表单（邮箱、密码、登录按钮、Google 登录）
